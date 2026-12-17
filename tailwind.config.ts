@@ -1,17 +1,12 @@
 import type { Config } from 'tailwindcss';
 
 const config: Config = {
-  content: [
-    './pages/**/*.{js,ts,jsx,tsx,mdx}',
-    './components/**/*.{js,ts,jsx,tsx,mdx}',
-    './app/**/*.{js,ts,jsx,tsx,mdx}',
-  ],
+  content: ['./app/**/*.{ts,tsx}', './components/**/*.{ts,tsx}'],
   theme: {
     extend: {
-      backgroundImage: {
-        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
-        'gradient-conic':
-          'conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))',
+      colors: {
+        // Brand: dark forest green
+        forest: { 50: '#eef7f1', 100: '#d5ecdd', 200: '#acd9bd', 300: '#7cc097', 400: '#4ea372', 500: '#2f8757', 600: '#216c45', 700: '#1b5638', 800: '#17452f', 900: '#123826', 950: '#0a2118' },
       },
     },
   },
